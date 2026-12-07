@@ -148,3 +148,19 @@ Six JavaScript functions built during the Loops section of FreeCodeCamp, focused
 - Array chunking
 
 Added: September 25, 2026
+
+### factorialCalculator.js
+A JavaScript function built during the Loops section of FreeCodeCamp that calculates the factorial of a number between 1 and 20:
+
+- `factorialCalculator` multiplies a running product by every integer from 1 up to the input, then returns it
+
+Example output: `Factorial of 15 is 1307674368000`
+
+Concepts practiced
+- `for` loop structure: start, condition, step
+- Running product with `*=`, starting `result` at 1
+- Correct placement of `return` outside the loop
+- Template literals
+- Edge cases: `0` returns 1 (correct, no special case needed); negative numbers also return 1, which is wrong, so input validation is still to do
+
+Added: December 7, 2026
