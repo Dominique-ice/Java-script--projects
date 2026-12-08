@@ -164,3 +164,17 @@ Concepts practiced
 - Edge cases: `0` returns 1 (correct, no special case needed); negative numbers also return 1, which is wrong, so input validation is still to do
 
 Added: December 7, 2026
+
+### repeatStringNumTimes.js
+A JavaScript function built during the Loops section of FreeCodeCamp that repeats a string a given number of times without using `.repeat()`:
+
+- `repeatStringNumTimes` returns an empty string if the number is zero or negative, otherwise builds the result one copy at a time in a `for` loop
+
+Concepts practiced
+- Guard clause: checking bad input before doing any work
+- Building a string with `+=`, starting from an empty string `""`
+- Correct placement of `return` outside the loop
+- Edge cases tested by hand: `2.5` returns `"abab"` (the loop never rounds), `"3"` works through type coercion, and `"abc"` returns `""` because it becomes `NaN` and every comparison with `NaN` is false
+- Input validation for non-numbers is still to do
+
+Added: December 8, 2026
