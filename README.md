@@ -178,3 +178,19 @@ Concepts practiced
 - Input validation for non-numbers is still to do
 
 Added: December 8, 2026
+
+
+### findLongestWordLength.js
+A JavaScript function built during the Loops section of FreeCodeCamp that returns the length of the longest word in a sentence:
+
+- `findLongestWordLength` splits the sentence into an array of words, then loops through them, keeping a running maximum
+
+Concepts practiced
+- Breaking a problem into steps: split, set a starting value, loop and compare, return
+- `.split(" ")` to turn a string into an array of words
+- `for...of` loop over an array
+- Running maximum: `maxLength` starts at `0` and is replaced only when a word is longer
+- Correct placement of `return` outside the loop
+- Edge cases tested by hand: `""` returns `0`, `"a  b"` returns `1`, `"  hello"` returns `5`, and a single word with no spaces returns `5`. Splitting on spaces creates empty "words" of length 0, but starting at zero means they never win
+
+Added: December 9, 2026
